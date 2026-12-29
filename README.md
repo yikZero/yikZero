@@ -1,16 +1,13 @@
-### Hi there 👋
+### Hi, I’m yikZero
 
-<!--
-**yikZero/yikZero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product manager based in Hangzhou. Building calm, local-first AI tools I use every day.
 
-Here are some ideas to get you started:
+### Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Gooko](https://github.com/yikZero/Gooko)** — Your AI stays on. A private assistant on your own computer, for code and everyday life.
+- **[Reso](https://github.com/yikZero/reso)** — Background-first macOS voice input: hold a hotkey, speak, and paste corrected text anywhere.
+- **[pi-seamless-copy](https://github.com/yikZero/pi-seamless-copy)** — Copy wrapped text from Pi’s fullscreen TUI without artificial line breaks.
+- **[Grok Ally](https://github.com/yikZero/grok-ally)** — Use Grok Build or Cursor Agent from Codex, Claude Code, or any local MCP client.
+- **[skills](https://github.com/yikZero/skills)** — Personal Agent Skills catalog for Claude Code and Codex.
+
+Find me on [X (@yikZero)](https://x.com/yikZero).
