@@ -5,8 +5,8 @@ Product manager based in Hangzhou. Building calm, local-first AI tools I use eve
 ### Building
 
 - **[Gooko](https://github.com/yikZero/Gooko)** — Your AI stays on. A private assistant on your own computer, for code and everyday life.
-- **[pi-seamless-copy](https://github.com/yikZero/pi-seamless-copy)** — Copy wrapped text from Pi’s fullscreen TUI without artificial line breaks.
 - **[Grok Ally](https://github.com/yikZero/grok-ally)** — Use Grok Build or Cursor Agent from Codex, Claude Code, or any local MCP client.
 - **[skills](https://github.com/yikZero/skills)** — Personal Agent Skills catalog for Claude Code and Codex.
+- **[pi-seamless-copy](https://github.com/yikZero/pi-seamless-copy)** — Copy wrapped text from Pi’s fullscreen TUI without artificial line breaks.
 
 Find me on [X (@yikZero)](https://x.com/yikZero) or [Telegram](https://t.me/yikzero).
